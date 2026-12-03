@@ -1,5 +1,8 @@
 # AEGIS
 
+![Panel de alertas de AEGIS con datos de laboratorio](docs/images/alertas-demo.webp)
+
+[Descarga gratuita para Windows](https://aegis-sentinel-web.pages.dev/es/download/) · [Comparte tu experiencia](https://github.com/muirsuelen27-pixel/AEGIS-Open/issues/1)
 La web oficial está disponible en https://aegis-sentinel-web.pages.dev/es/. AEGIS se ejecuta localmente.
 
 ## Mascota oficial

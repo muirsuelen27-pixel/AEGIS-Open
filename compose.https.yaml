@@ -1,0 +1,25 @@
+services:
+  aegis:
+    build: .
+    ports:
+      - "127.0.0.1:8443:8443"
+    command: ["python", "-m", "aegis.web", "--host", "0.0.0.0", "--port", "8443", "--database", "/data/aegis.sqlite3", "--encryption-key", "/run/secrets/aegis-storage-key", "--tls-cert", "/run/secrets/tls-cert", "--tls-key", "/run/secrets/tls-key"]
+    read_only: true
+    tmpfs: [/tmp]
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: [ALL]
+    volumes:
+      - aegis-data:/data
+    secrets: [aegis-storage-key, tls-cert, tls-key]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import ssl, urllib.request; urllib.request.urlopen('https://localhost:8443/api/health', context=ssl.create_default_context(cafile='/run/secrets/tls-cert'), timeout=2)"]
+    restart: unless-stopped
+volumes:
+  aegis-data:
+secrets:
+  aegis-storage-key:
+    file: ./work/aegis-storage.key
+  tls-cert:
+    file: ./work/tls/localhost.pem
+  tls-key:
+    file: ./work/tls/localhost-key.pem

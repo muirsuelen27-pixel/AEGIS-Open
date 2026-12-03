@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "dotnet", "dotnet", "{6E5FB255-784E-427E-BDD5-21DADB56F25F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Aegis.Contracts", "dotnet\Aegis.Contracts\Aegis.Contracts.csproj", "{7B2A4170-EB9B-4B95-8FF0-877EB4F099E6}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{8797E8F4-71EF-4A27-AF33-21F43E65B0EC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Aegis.Contracts.Tests", "dotnet\tests\Aegis.Contracts.Tests\Aegis.Contracts.Tests.csproj", "{23A52101-9714-4831-9429-EABC07A5C093}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7B2A4170-EB9B-4B95-8FF0-877EB4F099E6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7B2A4170-EB9B-4B95-8FF0-877EB4F099E6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7B2A4170-EB9B-4B95-8FF0-877EB4F099E6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7B2A4170-EB9B-4B95-8FF0-877EB4F099E6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{23A52101-9714-4831-9429-EABC07A5C093}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{23A52101-9714-4831-9429-EABC07A5C093}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{23A52101-9714-4831-9429-EABC07A5C093}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{23A52101-9714-4831-9429-EABC07A5C093}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{7B2A4170-EB9B-4B95-8FF0-877EB4F099E6} = {6E5FB255-784E-427E-BDD5-21DADB56F25F}
+		{8797E8F4-71EF-4A27-AF33-21F43E65B0EC} = {6E5FB255-784E-427E-BDD5-21DADB56F25F}
+		{23A52101-9714-4831-9429-EABC07A5C093} = {8797E8F4-71EF-4A27-AF33-21F43E65B0EC}
+	EndGlobalSection
+EndGlobal

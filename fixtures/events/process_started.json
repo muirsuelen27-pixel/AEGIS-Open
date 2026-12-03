@@ -1,0 +1,11 @@
+{
+  "event_id": "evt-001",
+  "timestamp": "2026-11-09T12:00:00Z",
+  "source": "fixture",
+  "category": "process",
+  "host": "example-host",
+  "payload": {
+    "process": "example.exe"
+  },
+  "schema_version": 1
+}

@@ -1,0 +1,21 @@
+{
+  "cli": {
+    "version": ">= 27.0.0",
+    "appVersionSource": "local"
+  },
+  "build": {
+    "preview": {
+      "distribution": "internal",
+      "env": { "EXPO_PUBLIC_ENABLE_TRAINING": "true" },
+      "android": { "buildType": "apk" }
+    },
+    "simulator": {
+      "ios": { "simulator": true }
+    },
+    "production": {
+      "distribution": "store",
+      "env": { "EXPO_PUBLIC_ENABLE_TRAINING": "false" },
+      "android": { "buildType": "app-bundle" }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "event_id": "evt-invalid-001",
+  "timestamp": "2026-11-09T12:05:00Z",
+  "category": "process",
+  "host": "example-host",
+  "payload": {
+    "process": "broken-example.exe"
+  },
+  "schema_version": 1
+}

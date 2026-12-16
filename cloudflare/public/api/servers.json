@@ -1,0 +1,8 @@
+{
+  "demo": true,
+  "servers": [
+    "web-01",
+    "db-02",
+    "edge-03"
+  ]
+}

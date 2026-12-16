@@ -93,3 +93,8 @@ The C# library does not access the machine, collect telemetry, or make network
 requests. It only defines and validates event data.
 
 
+
+
+## Demo para Cloudflare Pages
+
+[Configuración y API de ejemplo](cloudflare/README.md). La demo usa datos ficticios y funciona sin credenciales.

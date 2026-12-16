@@ -1,0 +1,25 @@
+{
+  "demo": true,
+  "alerts": [
+    [
+      "web-01",
+      "Alta",
+      "12 accesos fallidos en cinco minutos"
+    ],
+    [
+      "db-02",
+      "Media",
+      "Cambio en el horario de respaldo"
+    ],
+    [
+      "edge-03",
+      "Baja",
+      "Servicio reiniciado"
+    ],
+    [
+      "web-01",
+      "Media",
+      "Uso de CPU por encima de lo habitual"
+    ]
+  ]
+}

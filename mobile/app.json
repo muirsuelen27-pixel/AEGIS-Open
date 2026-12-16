@@ -3,7 +3,7 @@
     "name": "AEGIS",
     "slug": "aegis-mobile",
     "scheme": "aegis",
-    "version": "1.0.3",
+    "version": "1.2.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "dark",
@@ -16,7 +16,7 @@
     },
     "android": {
       "package": "dev.mathias.aegis.mobile",
-      "versionCode": 4,
+      "versionCode": 5,
       "adaptiveIcon": {
         "backgroundColor": "#080D16",
         "foregroundImage": "./assets/android-icon-foreground.png",

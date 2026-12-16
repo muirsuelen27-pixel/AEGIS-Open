@@ -1,5 +1,16 @@
 # AEGIS
 
+## AEGIS Mobile 1.2.0 · Vista previa
+
+Revisá las alertas de tus servidores Linux desde el teléfono. Consultá tu resumen privado en la web o conectate al servidor HTTPS de tu equipo para explorar alertas y eventos.
+
+[Iniciar sesión](https://aegis-sentinel-api.mathias-arayamuir.workers.dev/) · [Crear cuenta](https://aegis-sentinel-api.mathias-arayamuir.workers.dev/register) · [Descargas y firmas](https://github.com/muirsuelen27-pixel/AEGIS-Downloads/releases) · [Sitio del proyecto](https://aegis-sentinel-web.pages.dev/es/)
+
+**Android** · La vista previa abre Cloud en el navegador del dispositivo. La conexión directa al servidor requiere su propia cuenta local y la API móvil habilitada. Para consultar el resumen sin conexión marcá la opción de copia cifrada en ese navegador. El instalador de Windows sigue en 1.0 RC1.
+
+[Seguí los lanzamientos](https://github.com/muirsuelen27-pixel/AEGIS-Downloads) con **Watch → Custom → Releases**. [Contanos qué mejorarías](https://github.com/muirsuelen27-pixel/AEGIS-Downloads/issues) indicando dispositivo, versión y pasos para reproducir el problema. Omití credenciales y registros privados.
+
+
 ![Panel de alertas de AEGIS con datos de laboratorio](docs/images/alertas-demo.webp)
 
 [Descarga gratuita para Windows](https://aegis-sentinel-web.pages.dev/es/download/) · [Comparte tu experiencia](https://github.com/muirsuelen27-pixel/AEGIS-Open/issues/1)

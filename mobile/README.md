@@ -1,6 +1,27 @@
 # AEGIS Mobile
 
-Aplicación Expo SDK 58 para iOS y Android. Usa el backend Python existente mediante HTTPS. La opción **Explorar demo privada** usa exclusivamente `src/demo.ts` y no requiere una cuenta, servidores ni red.
+## Android 1.2.0 · Vista previa ARM64
+
+[Versiones y archivos de verificación](https://github.com/muirsuelen27-pixel/AEGIS-Downloads/releases) · [Compilación](https://github.com/muirsuelen27-pixel/AEGIS-Downloads/actions/workflows/android.yml)
+
+La aplicación **AEGIS Preview** se instala por separado con el identificador `dev.mathias.aegis.mobile.preview`. La firma de prueba se genera para cada compilación. Una actualización con otra firma requiere desinstalar la vista previa y puede borrar sus datos. Conservá cualquier información necesaria antes de hacerlo.
+
+### Elegí cómo entrar
+
+- **Iniciar sesión en Cloud** abre el navegador del dispositivo. Usá tu misma cuenta de [AEGIS Cloud](https://aegis-sentinel-api.mathias-arayamuir.workers.dev/). Para empezar desde cero elegí **Crear cuenta Cloud**. La cuenta guarda el último resumen importado, con totales y revisadas.
+- **Conectar al servidor local** abre el ingreso nativo para el servicio Python. Necesitás su dirección HTTPS y una cuenta en esa instalación. La biometría permite volver a abrir una sesión local guardada.
+- **Sin conexión** permite consultar el resumen cifrado del navegador si lo guardaste previamente en ese dispositivo. Las funciones remotas del servidor requieren conexión.
+
+### Prueba de aceptación en Android
+
+1. Compará el SHA-256 del APK con SHA256SUMS.txt y verificá que aparezca AEGIS Preview.
+2. Abrí Cloud, creá una cuenta de prueba y cargá un archivo JSON con `{"total":4,"reviewed":1}`. Verificá tres pendientes. Una segunda cuenta nueva debería aparecer vacía.
+3. Volvé a la app y probá un servidor autorizado. Verificá que una contraseña incorrecta no abra el panel y que una cuenta válida solo muestre los datos de su instalación.
+4. Probá el acceso web guardado en modo avión. Registrá por separado modelo, versión de Android y resultado. Las pruebas de 1.0.3 corresponden a la versión anterior.
+
+## Desarrollo
+
+Aplicación Expo SDK 58 para iOS y Android. Usa el backend Python existente mediante HTTPS. En compilaciones con entrenamiento habilitado, la opción **Explorar demo privada** usa exclusivamente `src/demo.ts` y no requiere una cuenta, servidores ni red.
 
 ## Iniciar en Expo Go
 

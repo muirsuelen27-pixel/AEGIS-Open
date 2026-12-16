@@ -44,7 +44,7 @@ Incluye una demo local separada y conexión HTTPS con la API Python. Consulta al
 los pasos de instalación, el estado probado y las limitaciones de distribución.
 
 **Distribución:** consulta https://aegis-sentinel-web.pages.dev/es/download/ para las versiones disponibles.
-La APK es una versión interna de prueba; la app para iPhone físico aún requiere firma de Apple.
+La vista previa de Android se distribuye mediante GitHub Releases. La app para iPhone físico aún requiere firma de Apple.
 
 **Inicio local:** compilar frontend con npm ci y npm run build, después
 ejecutar .\start-https.ps1 desde la raíz. Abrir https://127.0.0.1:8443.

@@ -2,6 +2,10 @@
 
 ## AEGIS Mobile 1.2.0 · Vista previa
 
+[**Descargar APK Android ARM64 · 1.2.0 Preview (33,3 MB)**](https://github.com/muirsuelen27-pixel/AEGIS-Downloads/releases/download/android-1.2.0-preview/AEGIS-1.2.0-preview-arm64.apk) · [SHA-256 y certificado](https://github.com/muirsuelen27-pixel/AEGIS-Downloads/releases/tag/android-1.2.0-preview)
+
+Se instala como AEGIS Preview. La firma es exclusiva de esta compilación. Futuras versiones podrían requerir desinstalarla y perder sus datos locales.
+
 Revisá las alertas de tus servidores Linux desde el teléfono. Consultá tu resumen privado en la web o conectate al servidor HTTPS de tu equipo para explorar alertas y eventos.
 
 [Iniciar sesión](https://aegis-sentinel-api.mathias-arayamuir.workers.dev/) · [Crear cuenta](https://aegis-sentinel-api.mathias-arayamuir.workers.dev/register) · [Descargas y firmas](https://github.com/muirsuelen27-pixel/AEGIS-Downloads/releases) · [Sitio del proyecto](https://aegis-sentinel-web.pages.dev/es/)
